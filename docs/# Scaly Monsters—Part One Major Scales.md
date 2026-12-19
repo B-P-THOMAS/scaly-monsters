@@ -90,7 +90,7 @@ Here are some building blocks to get you going. Ideally, try to work these out b
 
 ![](../images/common-scalic-building-blocks.png)
 
-For example, to play the entire A♭ Major scale, you’d start with the beneath-the-stave A♭ building block then combine it with the E♭ building block (remembering that E flat is the fifth note of the A flat building block).
+For example, to play the entire A♭ Major scale, you’d start with the beneath-the-stave A♭ building block then combine it with the E♭ building block (remembering that E♭ is the fifth note of the A♭ building block).
 
 Or to play the entire G Major scale, start with the under-the-stave G building block and combine it with the D building block. D is the fifth note of the G Major scale.
 Playing by ear improves your sense of the geography of your instrument, and means you’re not distracted by anything visual. You can concentrate on what your ears are telling you and what your hands and embouchure are doing.
