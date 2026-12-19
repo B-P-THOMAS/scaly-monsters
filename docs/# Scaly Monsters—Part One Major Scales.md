@@ -1,4 +1,4 @@
-# Scaly Monsters—Part One: Major Scales
+# Part One: Major Scales
 
 ## Introduction
 
@@ -90,7 +90,7 @@ Here are some building blocks to get you going. Ideally, try to work these out b
 
 ![](../images/common-scalic-building-blocks.png)
 
-For example, to play the entire A flat Major scale, you’d start with the beneath-the-stave A flat building block then combine it with the E flat building block (remembering that E flat is the fifth note of the A flat building block).
+For example, to play the entire A♭ Major scale, you’d start with the beneath-the-stave A♭ building block then combine it with the E♭ building block (remembering that E flat is the fifth note of the A flat building block).
 
 Or to play the entire G Major scale, start with the under-the-stave G building block and combine it with the D building block. D is the fifth note of the G Major scale.
 Playing by ear improves your sense of the geography of your instrument, and means you’re not distracted by anything visual. You can concentrate on what your ears are telling you and what your hands and embouchure are doing.
@@ -98,6 +98,6 @@ Playing by ear improves your sense of the geography of your instrument, and mean
 ## Closing Encouragement
 Try to be patient with yourself, as you should with anything you practise. There is no magic that can overnight turn you into a scales wizard. But—by practising these patterns you will be intensively exercising your brain and you will see improvements. Set yourself a long term goal—say in three months or a year’s time. Try to keep notes (a practice notebook) and you’ll see how you improve. At first it will seem like mentally Very Hard Work—but do persevere. I found that if one of these patterns seemed particularly difficult the first time I tried it, it somehow seemed easier when I came back to it the following day.
 
-The other thing to note is that some of the scale patterns fall much more readily under the fingers than others. The F Major pattern is probably the easiest, and I think (you may disagree) that the hardest patterns are either the low A¨ or A Major patterns.
+The other thing to note is that some of the scale patterns fall much more readily under the fingers than others. The F Major pattern is probably the easiest, and I think (you may disagree) that the hardest patterns are either the low A♭ or A Major patterns.
 A similar pattern-based approach is possible for minor scales too—but in that case instead of combining two identical interval building block patterns, the first and second patterns differ. I plan to create some notes on that too.
 
