@@ -20,10 +20,10 @@ Here’s what’s distinctive and useful about this particular pattern:
 These points are important to the modal approach I’m going to present here, as it relies on you being able to perform major scales (which you’re already familiar with) gradually modifying the scale degrees one at a time and in a particular order.
 
 So before you move on, perform all the Major scales using the above pattern. There should be no hesitation at all. The scale should be a continuous gesture with one valve combination moving unerringly to the next. I talk about this more in Scaly Monsters—Part One.
-## OK so what is a mode anyway?
-You’re already familiar with the rules (recipe?) you’d follow to construct and perform a Major scale: every ascending Major scale has the following pattern of tone and semitone intervals after the first note:  **⁕ T T S T T T S**. This pattern is unique to the Major scale—it doesn’t matter what the starting pitch is; unless the scale has that pattern of intervals, it’s not a Major scale.
+## OK, but what is a mode anyway?
+You’re already familiar with the rules (recipe?) you’d follow to construct and perform a Major scale: every ascending Major scale has the following pattern of tone and semitone intervals after the first note:  **⬤ T T S T T T S**. This pattern is unique to the Major scale—it doesn’t matter what the starting pitch is; unless the scale has that pattern of intervals, it’s not a Major scale.
 
-A Major mode (which is what I’m going to stick to here) keeps the same order of intervals as the Major scale, but starts on a different degree, e.g. **⁕ T S T T T S T**. As there are seven pitches in a Major scale before you reach the octave, you have a choice of seven possible starting notes, so for any Major scale there is a family of seven related Modes. Each mode has a Greek name, and there’s a way to remember all those Greek names, in order:
+A Major mode (which is what I’m going to stick to here) keeps the same order of intervals as the Major scale, but starts on a different degree, e.g. **⬤ T S T T T S T**. As there are seven pitches in a Major scale before you reach the octave, you have a choice of seven possible starting notes, so for any Major scale there is a family of seven related Modes. Each mode has a Greek name, and there’s a way to remember all those Greek names, in order:
 
 ## Mnemonic Memory Aid
 We’ve all come across musical mnemonics – from **All Cows Eat Grass** to **Father Charles Goes Down And Ends Battle**. I’d like to introduce a new one, to help you remember the names of the modes in the right order. There’s nothing magical about these mode names—their main purpose is to provide a grammar that lets you describe and discuss what you’re hearing. Here’s the mnemonic:
@@ -44,18 +44,20 @@ You can see the modes have a numerical relationship to one another and to the re
 
 ## The problem with white notes
 In the past I’ve had modes explained to me like this:
+
 - Look at the piano keyboard…
--  See how the C Major scale uses only the white notes.
+- See how the C Major scale uses only the white notes.
 - Play an 8-note scale starting on a C—that’s the C Ionian mode.
 - Play an 8-note scale starting on a D—that’s a D Dorian.
 - etc…
+
 To this day I have problems with this explanation:
 
 - Once you’ve played the C Major scale, it’s hard to hear any of its family of related modes without feeling like you’re playing a sequence but still in C Major. The modes don’t feel like stable scales, more like sequences that are being pulled back to C Major.
 - Sure you can construct the seven different modes but each mode starts on a different pitch, which makes it very hard to assimilate the quality of each mode and the differences between them. It’s like trying to compare a B Harmonic minor with a G Melodic minor. It’s far easier to compare the sound of two different modes if they have the same starting note.
 ## The solution
 I’d like to suggest a better way to tackle Mode construction. I’m going to start with the Modes related to the C Major scale, then we’re going to spot the pattern within those modes that will let us construct the Modes for any Major scale.
-Instead of the problematic white notes approach described above, I’m going to construct the list of seven Major scales that contain the note C. You’ve probably spotted already that B Major contains C, as does A Major. But how would you construct the complete list? The following uses the idea of **Inversion**. Let me explain:
+Instead of the problematic white notes approach described above, I’m going to construct the list of seven Major scales that contain the note C. You’ve probably spotted already that B♭ Major contains C, as does A♭ Major. But how would you construct the *complete* list? The following uses the idea of **Inversion**. Let me explain:
 
 As I mentioned earlier, an ascending Major scale has a unique signature of intervals, T = Tone, S = Semitone. Notice each letter describing an interval is between two pitches.
 
