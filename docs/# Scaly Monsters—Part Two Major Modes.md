@@ -124,7 +124,7 @@ Here’s a pie chart showing the notes of the C Major scale, (aka the C Ionian m
 
 ![](../images/pie-chart-C-major.png)
 
-Each slice of pie is either a Tone (there are five big slices) or a Semitone (there are two small slices). The pie slices are arranged in the distinctive ⁕ T T S T T T S order. Starting with the C at the top of the chart, you can walk round the chart clockwise reading off the scale degrees. Notice that the two semitone slices are on opposite sides of the pie, lying along the diameter. This arrangement of slices is the visual signature of a Major scale.
+Each slice of pie is either a Tone (there are five big slices) or a Semitone (there are two small slices). The pie slices are arranged in the distinctive ⬤ T T S T T T S order. Starting with the C at the top of the chart, you can walk round the chart clockwise reading off the scale degrees. Notice that the two semitone slices are on opposite sides of the pie, lying along the diameter. This arrangement of slices is the visual signature of a Major scale.
 
 I can take the C Major scale pattern above and rotate the **entire pie dish** clockwise through 150°, raising every scale degree by a perfect fourth, and the blob that was at C is now at F, and so on. 
 
