@@ -1,5 +1,5 @@
-## Part Two: Major Modes
-# Introduction
+# Part Two: Major Modes
+## Introduction
 Learning to play musical Modes (not just learning about them) has lots of benefits:
  - It will improve your ability to hear, understand and reproduce musical content
  - It will improve your sense of the geography of your instrument
@@ -7,7 +7,7 @@ Learning to play musical Modes (not just learning about them) has lots of benefi
  - It will give you a deeper insight into the relationships between keys and scales
 
 Pretty bold claims, eh? Let’s dig in.
-# Prerequisites
+## Prerequisites
 You’ll have all the major scales under your fingers. There’s one rhythmic scale pattern in particular that’s really helpful for scale practice, and it makes Modes easier too. Here it is:
 
 ![](../images/ascending-and-descending-one-octave-scale-pattern-starting-on-C-no-legends.png)
