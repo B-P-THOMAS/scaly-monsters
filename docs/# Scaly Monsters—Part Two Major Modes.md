@@ -99,17 +99,17 @@ Here’s the reordered list, showing what degree to modify to move from one mode
 | ----- | ----- | ----- | ----- |
 | C Lydian | 4 | C Ionian… | …which is the C Major scale, which has zero accidentals in its key signature |
 | C Ionian | 7 | C Mixolydian… | …which starts on degree 5 of the F Major scale which has one flat in its key signature. | 
-| C Mixolydian | 3 | C Dorian… | …which starts on degree 2 of the B Major scale, which has two flats in its key signature. |
-| C Dorian | 6 | C Aolian… | …which starts on degree 6 of the E Major scale, which has three flats in its key signature | 
-| C Aolian | 2 | C Phrygian… | …which starts on degree 3 of the A Major scale, which has four flats in its key signature |
-| C Phrygian | 5 | C Lochrian… | …which starts on degree 7 of the D Major scale, which has five flats in its key signature | 
-| C Lochrian | 1 | C♭ Lydian… | …which starts on degree 4 of the G Major scale, which has six flats in its key signature |
+| C Mixolydian | 3 | C Dorian… | …which starts on degree 2 of the B♭ Major scale, which has two flats in its key signature. |
+| C Dorian | 6 | C Aolian… | …which starts on degree 6 of the E♭ Major scale, which has three flats in its key signature | 
+| C Aolian | 2 | C Phrygian… | …which starts on degree 3 of the A♭ Major scale, which has four flats in its key signature |
+| C Phrygian | 5 | C Lochrian… | …which starts on degree 7 of the D♭ Major scale, which has five flats in its key signature | 
+| C Lochrian | 1 | C♭ Lydian… | …which starts on degree 4 of the G♭ Major scale, which has six flats in its key signature |
 
 Here it is written out:
 
 ![](../images/seven-major-modes-descending-by-degree.png)
 
-The first scale you played was C Lydian, and the last one you played was C♭ Lydian. You’re probably more comfortable thinking about B rather than C♭. That’s fine—the two pitches and their scales are enharmonically equivalent. Your next starting scale then is B Lydian, which is like B Major with a sharpened fourth degree. Then you play through the sequence of modes again, modifying the degrees in the same order until you reach B Lydian. And so on.
+The first scale you played was C Lydian, and the last one you played was C♭ Lydian. You’re probably more comfortable thinking about B rather than C♭. That’s fine—the two pitches and their scales are enharmonically equivalent. Your next starting scale then is B Lydian, which is like B Major with a sharpened fourth degree. Then you play through the sequence of modes again, modifying the degrees in the same order until you reach B♭ Lydian. And so on.
 
 ![](../images/seven-major-modes-descending-by-degree-starting-on-B.png)
 
