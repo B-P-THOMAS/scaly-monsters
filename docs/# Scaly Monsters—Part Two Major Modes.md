@@ -132,11 +132,11 @@ I can take the C Major scale pattern above and rotate the **entire pie dish** cl
 
 We’ve transposed (rotated!) our C Major scale to F Major. But you should also be able to see that if you compare letter names, this new chart is identical to the first one, except the B note, the 7th degree of the C Major scale has been flattened to B♭. We’ve swapped the positions of two slices of the pie. If we walk around the circle starting from the C, this time we get the notes of the **C Mixolydian scale**.
 
-Directly opposite the B in the second chart is an E. Now in the third chart I’ve flattened that E to an E♭
+Directly opposite the B♭ in the second chart is an E. Now in the third chart I’ve flattened that E to an E♭
 
 ![](../images/pie-chart-B-flat-major-v2.png)
 
-Once again, we end up with the distinctive interval pattern of a major scale. (Actually the B♭ Major scale), and walking round the circle starting at the C we have the notes of the C Dorian mode.
+Once again, we end up with the distinctive interval pattern of a major scale. (Actually the B♭ Major scale), and walking round the circle starting at the C we have the notes of the **C Dorian mode**.
 
 I've written the accompanying javascript app. You can watch the pie chart change as you advance through the keys.
 
