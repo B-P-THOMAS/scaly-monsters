@@ -122,23 +122,23 @@ There’s a really satisfying visual demonstration of what happens when you modi
 
 Here’s a pie chart showing the notes of the C Major scale, (aka the C Ionian mode). 
 
-![](../images/pie-chart-C-major.png)
+![](../images/c-major-scale-pie-chart-v2.png)
 
 Each slice of pie is either a Tone (there are five big slices) or a Semitone (there are two small slices). The pie slices are arranged in the distinctive **⬤ T T S T T T S** order. Starting with the C at the top of the chart, you can walk round the chart clockwise reading off the scale degrees. Notice that the two semitone slices are on opposite sides of the pie, lying along the diameter. This arrangement of slices is the visual signature of a Major scale.
 
 I can take the C Major scale pattern above and rotate the **entire pie dish** clockwise through 150°, raising every scale degree by a perfect fourth, and the blob that was at C is now at F, and so on. 
 
-![](../images/pie-chart-F-major.png)
+![](../images/pie-chart-F-major-v2.png)
 
 We’ve transposed (rotated!) our C Major scale to F Major. But you should also be able to see that if you compare letter names, this new chart is identical to the first one, except the B note, the 7th degree of the C Major scale has been flattened to B♭. We’ve swapped the positions of two slices of the pie. If we walk around the circle starting from the C, this time we get the notes of the **C Mixolydian scale**.
 
 Directly opposite the B in the second chart is an E. Now in the third chart I’ve flattened that E to an E♭
 
-![](../images/pie-chart-B-flat-major.png)
+![](../images/pie-chart-B-flat-major-v2.png)
 
 Once again, we end up with the distinctive interval pattern of a major scale. (Actually the B♭ Major scale), and walking round the circle starting at the C we have the notes of the C Dorian mode.
 
-There’s an accompanying MusicalPieChart.pdf that I created from a program I wrote in the Processing language. You can watch the keys changing as you advance through the pages of the pdf.
+I've written the accompanying javascript app. You can watch the pie chart change as you advance through the keys.
 
 ## Enharmonic Equivalence
 Each time we perform our set of seven modes, the related Major scale moves down a semitone. We’re effectively adding seven flats to our starting key signature. For instance, if our starting key contains 4 flats (key signature is A Major) and we play our sequence of modes, we’ve now got 11 flats(!). But one semitone lower than A Major is G Major which has one sharp. Turns out you can convert between a sharp key signature and a flat key signature by subtracting the number of accidentals from 12, or to put it another way, **the sum of the number of flats and sharps is always 12**.

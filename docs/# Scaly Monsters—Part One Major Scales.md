@@ -71,17 +71,17 @@ What about the other Major scales? The building block approach works on every Ma
 
 Instead of arranging that sequence in a line, you can treat the arrangement of Tones and Semitones as slices of pie. There are Tone slices and Semitone slices. The pie chart below has a C at the top. You can read off the notes of the C Major scale by moving around the chart clockwise. The arrangement of slices is very distinctive. Can you see the pattern?
 
-![](../images/c-major-scale-pie-chart.png)
+![](../images/c-major-scale-pie-chart-v2.png)
 
 The building block approach works because for every Major scale there are two places in the scale where there is a TTST sequence of intervals.
 
 The first TTST sequence starts at the first note (root) of the scale, the note C in this example:
 
-![](../images/t-t-s-t-pattern-starting-on-C.png)
+![](../images/t-t-s-t-pattern-starting-on-C-v2.png)
 
 The other TTST sequence starts at the fifth degree of the scale, G in this example:
 
-![](../images/t-t-s-t-pattern-starting-on-G.png)
+![](../images/t-t-s-t-pattern-starting-on-G-v2.png)
 
 If I play a TTST sequence it could be my lower building block, or it could just as easily be an upper building block. This means every five note building block belongs to two Major scales. And this means that by practising one building block, you’re actually practising parts of two scales!
 
